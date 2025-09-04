@@ -1,0 +1,57 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    },
+    {
+      "id": "3",
+      "title": "abc",
+      "views": 400
+    },
+    {
+      "id": "4",
+      "title": "xyz",
+      "views": 500
+    }
+  ],
+  "mobiles": [
+    {
+      "id": "1",
+      "brand": "Samsung",
+      "model": "Galaxy S23",
+      "price": 70000
+    },
+    {
+      "id": "2",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "price": 80000
+    }
+  ],
+  "TVs": [
+    {
+      "id": "1",
+      "title": "aaa",
+      "location": "proddature",
+      "Price": 2500000
+    },
+    {
+      "id": "2",
+      "brand": "LG",
+      "model": "OLED C3",
+      "price": 120000
+    },
+    {
+      "id": "3",
+      "brand": "sony",
+      "location": "bnglor"
+    }
+  ]
+}
